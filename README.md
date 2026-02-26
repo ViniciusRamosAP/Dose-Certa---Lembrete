@@ -1,4 +1,4 @@
-## 📜 Política de Privacidade do App Dose Certa - Lembrete
+## 📜 Política de Privacidade do App Lembrete de Medicamentos
 
 Esta Política de Privacidade descreve como o aplicativo Dose Certa - Lembrete (doravante “o Aplicativo”), desenvolvido por Vinicius Ramos Alves Prado, coleta, usa e protege as informações dos usuários.
 
